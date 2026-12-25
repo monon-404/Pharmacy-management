@@ -1,0 +1,13 @@
+9RT Pharmacy - Windows Forms (.NET Framework 4.7.2) + Microsoft SQL Server
+
+Setup
+1. In SQL Server Management Studio, run Database\9RT_Pharmacy_Database.sql (F5).
+2. Optional sample data: run Database\full_sample_data.sql.
+   Warning: it erases everything in pharmacy_9rt and fills it again.
+3. Open "Pharmacy management.slnx" in Visual Studio and press F5.
+
+The app uses your Windows login on localhost. For another server, edit Classes\DB.cs.
+Do not upload a real password.
+
+Demo logins: admin / admin123, cashier / cashier123,
+pharmacist / pharma123 (monon / pharma123 after loading the sample data).
